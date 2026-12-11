@@ -1,4 +1,4 @@
-# dia-01-fundamentos-cibersegurança
+
 # Dia 01 — Fundamentos de Cibersegurança e SOC
 
 ## Objetivo
